@@ -1,0 +1,1 @@
+![](https://sun9-40.userapi.com/impg/XDbwqvU1mQVrHtQwKdWm4JajE2zIxXY536SIBw/_aK82_lQVdw.jpg?size=1540x1788&quality=95&sign=0aac64c037f15e8f58b7c4d458992d3b&type=album)
